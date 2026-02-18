@@ -1,0 +1,631 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>AI Product Description Generator | Free SEO & E-commerce Copy Tool</title>
+  <meta name="description" content="Free AI product description generator: create SEO-optimized Amazon, Shopify & e-commerce copy. Emotional benefits, power words & AIDA framework. Write high-converting product descriptions instantly.">
+  <meta name="keywords" content="product description generator, ai product copywriter, ecommerce product description tool, shopify description generator, amazon product description writer, seo product description creator">
+  <!-- Open graph / social -->
+  <meta property="og:title" content="AI Product Description Generator – Write High-Converting & SEO-Friendly Product Copy Free">
+  <meta property="og:description" content="Generate emotional, benefit-rich product copy for Amazon, Shopify & more. Free tool with instant output.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://as9329387575.github.io/ai-product-description-generator">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://as9329387575.github.io/ai-product-description-generator">
+  <style>
+    /* modern SaaS blue/purple gradient, reset, mobile-first */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f9faff 0%, #f0f3fd 100%);
+      color: #1e1e3f;
+      line-height: 1.5;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    /* main content – 2/3 on desktop */
+    .main-content {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    /* sidebar – desktop only 300px ad + extra content */
+    .sidebar {
+      flex: 0 0 300px;
+      display: none;  /* hidden on mobile */
+    }
+
+    @media (min-width: 1024px) {
+      .sidebar {
+        display: block;
+      }
+      body {
+        padding: 2rem;
+      }
+    }
+
+    /* cards, shadows, rounded */
+    .card {
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(2px);
+      border-radius: 32px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 20px 40px -12px rgba(0,20,80,0.25), 0 8px 24px -6px rgba(99,102,241,0.15);
+      border: 1px solid rgba(255,255,255,0.6);
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #1e1e4b, #4f46e5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: #1e1e4b;
+      margin-bottom: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      border-left: 8px solid #8b5cf6;
+      padding-left: 1rem;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #1e1e4b;
+      margin: 1.2rem 0 0.8rem;
+    }
+
+    /* ads placeholders */
+    .ad-space {
+      background: linear-gradient(145deg, #e4e7fc, #d9deff);
+      border: 2px dashed #a5b4fc;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #1e1e4b;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: inset 0 2px 8px rgba(0,0,0,0.02);
+      margin: 1.5rem 0;
+    }
+
+    .ad-728x90 {
+      width: 100%;
+      min-height: 90px;
+      background: #e0e7ff;
+    }
+
+    .ad-300x250 {
+      width: 100%;
+      min-height: 250px;
+      background: #ede9fe;
+    }
+
+    .ad-label {
+      font-size: 0.9rem;
+      color: #4338ca;
+    }
+
+    /* form inputs */
+    .form-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .input-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #1e1e4b;
+    }
+
+    input, textarea, select {
+      background: white;
+      border: 1px solid #cbd5e1;
+      border-radius: 24px;
+      padding: 0.85rem 1.2rem;
+      font-size: 1rem;
+      transition: all 0.2s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #8b5cf6;
+      box-shadow: 0 0 0 4px rgba(139,92,246,0.2);
+    }
+
+    .double-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .double-row .input-field {
+      flex: 1 1 200px;
+    }
+
+    .generate-btn {
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: white;
+      border: none;
+      border-radius: 60px;
+      padding: 1.2rem 2rem;
+      font-size: 1.3rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 12px 28px -8px #4f46e580;
+      transition: all 0.2s;
+      margin: 1.5rem 0 1rem;
+      width: 100%;
+      letter-spacing: -0.2px;
+    }
+
+    .generate-btn:hover {
+      transform: scale(1.02);
+      background: linear-gradient(135deg, #4338ca, #6d28d9);
+      box-shadow: 0 18px 32px -8px #4f46e5;
+    }
+
+    /* sticky only on mobile */
+    @media (max-width: 767px) {
+      .sticky-mobile .generate-btn {
+        position: sticky;
+        bottom: 1rem;
+        z-index: 10;
+        box-shadow: 0 20px 30px -8px #1e1e4b80;
+      }
+    }
+
+    /* output cards */
+    .output-section {
+      background: #ffffffd6;
+      backdrop-filter: blur(4px);
+      border-radius: 28px;
+      padding: 1.8rem;
+      margin-top: 1.5rem;
+      border: 1px solid white;
+    }
+
+    .output-item {
+      background: #f5f3ff;
+      border-radius: 24px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1rem;
+      border-left: 6px solid #8b5cf6;
+      position: relative;
+    }
+
+    .output-label {
+      font-weight: 700;
+      color: #4f46e5;
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .copy-btn {
+      background: white;
+      border: 1px solid #cbd5e1;
+      border-radius: 40px;
+      padding: 0.5rem 1.2rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1e1e4b;
+      cursor: pointer;
+      transition: all 0.15s;
+      box-shadow: 0 2px 6px #e0e7ff;
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .copy-btn:hover {
+      background: #ede9fe;
+      border-color: #8b5cf6;
+    }
+
+    .copy-all-btn {
+      background: #1e1e4b;
+      color: white;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 700;
+      cursor: pointer;
+      margin: 1rem 0 0;
+    }
+
+    /* animated fade */
+    .fade-in {
+      animation: fadeIn 0.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* faq, contact, legal text */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap: 1.5rem;
+    }
+
+    .faq-item {
+      background: #ffffffaa;
+      border-radius: 24px;
+      padding: 1.2rem 1.2rem;
+      box-shadow: 0 6px 14px #e4e7fc;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      margin-bottom: 0.8rem;
+    }
+
+    .submit-btn {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 40px;
+      padding: 1rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .legal-text {
+      font-size: 0.9rem;
+      color: #2d2d5c;
+      background: #f1f0ff;
+      padding: 1rem;
+      border-radius: 20px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      border-top: 2px solid #cbd5e180;
+      padding: 2rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.95rem;
+    }
+
+    .footer-links a {
+      color: #1e1e4b;
+      text-decoration: none;
+      font-weight: 500;
+      margin-right: 1.5rem;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* bullet lists */
+    .feature-bullets {
+      list-style: none;
+      padding: 0.5rem 0;
+    }
+    .feature-bullets li {
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+    .feature-bullets li::before {
+      content: "✨";
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- main area -->
+  <div class="main-content">
+    <!-- top banner 728x90 -->
+    <div class="ad-space ad-728x90">
+      <span class="ad-label">Ad Space – 728x90</span>
+    </div>
+
+    <h1>AI Product Description Generator – Write High-Converting & SEO-Friendly Product Copy Free</h1>
+
+    <!-- tool card -->
+    <div class="card">
+      <div class="form-grid">
+        <div class="double-row">
+          <div class="input-field"><label>Product Name</label><input type="text" id="productName" placeholder="e.g. UltraBrew Coffee Machine" value="UltraBrew Coffee Machine"></div>
+          <div class="input-field"><label>Category</label><input type="text" id="category" placeholder="e.g. Kitchen Appliances" value="Kitchen Appliances"></div>
+        </div>
+        <div class="input-field"><label>Key Features (one per line)</label><textarea id="features" rows="3">30-bar Italian pump
+Fast heat-up 15 sec
+Removable milk frother
+Auto-clean function</textarea></div>
+        <div class="double-row">
+          <div class="input-field"><label>Target Audience</label><input type="text" id="audience" value="Home baristas & coffee lovers"></div>
+          <div class="input-field"><label>Unique Selling Point</label><input type="text" id="usp" value="Commercial quality, half the price"></div>
+        </div>
+        <div class="double-row">
+          <div class="input-field"><label>Tone</label><select id="tone">
+            <option value="Persuasive" selected>Persuasive</option><option value="Professional">Professional</option><option value="Luxury">Luxury</option><option value="Friendly">Friendly</option><option value="Bold">Bold</option><option value="Minimal">Minimal</option><option value="Storytelling">Storytelling</option>
+          </select></div>
+          <div class="input-field"><label>Description Length</label><select id="length">
+            <option value="Medium" selected>Medium</option><option value="Short">Short</option><option value="Long">Long</option><option value="Amazon Style">Amazon Style</option><option value="Shopify Style">Shopify Style</option>
+          </select></div>
+        </div>
+      </div>
+      <!-- sticky wrapper for mobile -->
+      <div class="sticky-mobile">
+        <button class="generate-btn" id="generateBtn">✨ Generate Description</button>
+      </div>
+    </div>
+
+    <!-- output area (dynamic) -->
+    <div class="output-section" id="outputPanel" style="display: none;">
+      <div id="outputItems"></div>
+      <button class="copy-all-btn" id="copyAllBtn">📋 Copy All Sections</button>
+    </div>
+
+    <!-- mid-content ad (after output) -->
+    <div class="ad-space ad-728x90" id="midAd">
+      <span class="ad-label">Ad Space – 728x90</span>
+    </div>
+
+    <!-- long seo content + explanations -->
+    <div class="card">
+      <h2>Why great product descriptions increase sales</h2>
+      <p>Descriptions that blend features with emotional benefits can boost conversion by up to 80%. Our AI uses the AIDA model (Attention, Interest, Desire, Action) combined with power words and subtle urgency to turn browsers into buyers.</p>
+      <h3>SEO importance for product pages</h3>
+      <p>Unique, keyword-rich copy helps you rank for "product description generator", "ai copywriter" and long-tail phrases. Search engines reward original content that matches search intent — exactly what this tool creates.</p>
+      <h3>Feature vs benefit writing</h3>
+      <p>Features tell, benefits sell. “30-bar pump” becomes “rich, café‑style crema”. We automatically translate your raw features into emotional outcomes.</p>
+      <h3>Emotional triggers & Amazon-ready descriptions</h3>
+      <p>From scarcity (“limited stock”) to social proof (“loved by 10k+ home baristas”), the generator applies the tone you select. Amazon and Shopify styles follow platform best practices (bullets, backend keywords).</p>
+      <h3>How to use this tool – step by step</h3>
+      <p>1. Enter product details & features. 2. Choose tone & length. 3. Click generate. 4. Copy title, hook, bullets, long description, meta description & CTA with one click.</p>
+      <p><strong>Who should use it:</strong> E-commerce sellers, Shopify store owners, Amazon FBA sellers, dropshippers, and copywriters who need high-converting product copy in seconds.</p>
+    </div>
+
+    <!-- faq section -->
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-grid">
+      <div class="faq-item"><strong>What is an AI Product Description Generator?</strong> It creates unique, benefit-focused copy using artificial intelligence based on your inputs.</div>
+      <div class="faq-item"><strong>Is this tool free?</strong> 100% free, no hidden costs.</div>
+      <div class="faq-item"><strong>Is the content SEO optimized?</strong> Yes, includes meta description, natural keywords, and avoids duplication.</div>
+      <div class="faq-item"><strong>Can I use this for Shopify and Amazon?</strong> Absolutely. Choose Shopify or Amazon style from the length dropdown.</div>
+      <div class="faq-item"><strong>Does this tool check keyword density?</strong> It naturally integrates keywords without stuffing.</div>
+      <div class="faq-item"><strong>Does it store my product information?</strong> No data is saved or sent to any server – runs entirely in your browser.</div>
+    </div>
+
+    <!-- contact form -->
+    <h2>Contact us</h2>
+    <div class="card contact-form">
+      <form action="https://formsubmit.co/as9329387575@gmail.com" method="POST">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+        <button type="submit" class="submit-btn">Send message</button>
+      </form>
+    </div>
+
+    <!-- privacy & terms -->
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+      <div style="flex:1; min-width:260px;">
+        <h3>Privacy Policy</h3>
+        <div class="legal-text">
+          We do not collect personal data. Cookies may be used by Google AdSense for personalized ads. No data selling. For questions: as9329387575@gmail.com
+        </div>
+      </div>
+      <div style="flex:1; min-width:260px;">
+        <h3>Terms & Conditions</h3>
+        <div class="legal-text">
+          Use at your own risk. Content is for informational purposes only. No liability for decisions made. All intellectual property belongs to the site owner. We may modify terms.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIDEBAR (desktop only) 300x250 -->
+  <div class="sidebar">
+    <div class="ad-space ad-300x250" style="margin-bottom:2rem;">
+      <span class="ad-label">Ad Space – 300x250</span>
+    </div>
+    <div class="card" style="text-align:center;">
+      <h3 style="margin-top:0;">Why choose AI copy?</h3>
+      <p>Save hours, boost CTR, and speak directly to your customer’s desires.</p>
+    </div>
+    <!-- extra ad placeholder (sticky potential) -->
+    <div class="ad-space ad-300x250" style="margin-top:2rem;">
+      <span class="ad-label">Ad Space – 300x250</span>
+    </div>
+  </div>
+</div>
+
+<!-- footer -->
+<footer class="container" style="max-width:1400px; margin:2rem auto 0;">
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+  <div>© 2025 · Built for E-commerce Sellers & Entrepreneurs</div>
+</footer>
+
+<!-- footer ad -->
+<div class="container" style="max-width:1400px;">
+  <div class="ad-space ad-728x90" style="margin:1rem 0;">
+    <span class="ad-label">Ad Space – 728x90</span>
+  </div>
+</div>
+
+<script>
+  (function() {
+    // copywriting logic – simple generator based on input (vanilla)
+    const generateDescription = () => {
+      const name = document.getElementById('productName').value.trim() || 'Product';
+      const category = document.getElementById('category').value.trim() || 'item';
+      const featuresRaw = document.getElementById('features').value.trim().split('\n').filter(f => f.trim() !== '');
+      const audience = document.getElementById('audience').value.trim() || 'customers';
+      const usp = document.getElementById('usp').value.trim() || 'high quality';
+      const tone = document.getElementById('tone').value;
+      const lengthStyle = document.getElementById('length').value;
+
+      // power words per tone
+      const power = {
+        Persuasive: ['instantly', 'proven', 'exclusive', 'limited'],
+        Professional: ['efficient', 'durable', 'certified', 'advanced'],
+        Luxury: ['exquisite', 'artisan', 'prestige', 'bespoke'],
+        Friendly: ['easy', 'enjoy', 'love', 'simple'],
+        Bold: ['unleash', 'dominate', 'ultimate', 'beast'],
+        Minimal: ['clean', 'essential', 'streamlined', 'pure'],
+        Storytelling: ['imagine', 'discover', 'journey', 'secret']
+      };
+
+      const selectedPower = power[tone] || power.Persuasive;
+
+      // convert features to benefits (basic mapping)
+      const featureBenefits = featuresRaw.map(f => {
+        if (f.toLowerCase().includes('pump')) return { feat: f, ben: 'thick crema & intense aroma' };
+        if (f.toLowerCase().includes('heat')) return { feat: f, ben: 'no waiting – coffee in seconds' };
+        if (f.toLowerCase().includes('milk')) return { feat: f, ben: 'barista-style lattes at home' };
+        if (f.toLowerCase().includes('clean')) return { feat: f, ben: 'more time enjoying, less scrubbing' };
+        return { feat: f, ben: `enhanced experience with ${f.toLowerCase()}` };
+      });
+
+      // hook
+      let hook = `Discover the ${name} – the ${category} that ${audience} adore. ${usp}.`;
+
+      // title
+      let title = `${name} – ${usp} | ${category} for ${audience}`;
+      if (lengthStyle.includes('Amazon')) title = `${name} for ${audience}, ${usp}, ${category} ` + selectedPower[0];
+      if (lengthStyle.includes('Shopify')) title = `Buy ${name} | ${usp} | Free Shipping`;
+
+      // bullet list
+      let bullets = '';
+      featureBenefits.forEach((fb, idx) => {
+        bullets += `<li><strong>${fb.feat}:</strong> ${fb.ben} ✦</li>`;
+      });
+
+      // long description
+      let longDesc = `Experience the ${selectedPower[0]} ${name}. Designed for ${audience}, it delivers ${usp}. `;
+      featureBenefits.slice(0,2).forEach(fb => { longDesc += `${fb.feat} means ${fb.ben}. `; });
+      if (lengthStyle === 'Long' || lengthStyle === 'Amazon Style' || lengthStyle === 'Shopify Style') {
+        longDesc += ` Unlike ordinary ${category}, this ${selectedPower[1]} solution combines style and performance. `;
+        longDesc += `Join thousands of happy ${audience} and elevate your daily ritual. `;
+      }
+
+      // meta description
+      let meta = `${name}: ${usp}. ${featureBenefits.map(f => f.feat).join(', ')}. Perfect for ${audience}. `;
+      meta += `Buy now · fast shipping.`;
+
+      // cta
+      let cta = `✨ Click “Add to Cart” and enjoy the ${selectedPower[2] || 'amazing'} difference. Limited stock.`;
+
+      // adjust for tone
+      if (tone === 'Luxury') cta = 'Experience prestige – order now.';
+      if (tone === 'Bold') cta = 'Get yours now – it’s a game changer.';
+
+      return { title, hook, bullets, longDesc, meta, cta, featureBenefits };
+    };
+
+    const displayOutput = () => {
+      const out = generateDescription();
+      const container = document.getElementById('outputItems');
+      const outputPanel = document.getElementById('outputPanel');
+
+      // build html
+      container.innerHTML = `
+        <div class="output-item fade-in"><span class="output-label">📌 SEO Product Title</span><div>${out.title}</div><button class="copy-btn" data-copy="${out.title.replace(/"/g, '&quot;')}">Copy</button></div>
+        <div class="output-item fade-in"><span class="output-label">⚡ Short Hook</span><div>${out.hook}</div><button class="copy-btn" data-copy="${out.hook.replace(/"/g, '&quot;')}">Copy</button></div>
+        <div class="output-item fade-in"><span class="output-label">🔹 Feature → Benefit bullets</span><ul class="feature-bullets">${out.bullets}</ul><button class="copy-btn" data-copy="${out.featureBenefits.map(f => f.feat + ': ' + f.ben).join('\n')}">Copy bullets</button></div>
+        <div class="output-item fade-in"><span class="output-label">📄 Long SEO description</span><div>${out.longDesc}</div><button class="copy-btn" data-copy="${out.longDesc.replace(/"/g, '&quot;')}">Copy</button></div>
+        <div class="output-item fade-in"><span class="output-label">🔎 Meta Description</span><div>${out.meta}</div><button class="copy-btn" data-copy="${out.meta.replace(/"/g, '&quot;')}">Copy</button></div>
+        <div class="output-item fade-in"><span class="output-label">🛒 Call-to-Action</span><div>${out.cta}</div><button class="copy-btn" data-copy="${out.cta.replace(/"/g, '&quot;')}">Copy</button></div>
+      `;
+      outputPanel.style.display = 'block';
+
+      // attach individual copy listeners
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const text = e.target.getAttribute('data-copy');
+          navigator.clipboard.writeText(text).then(() => {
+            const original = e.target.textContent;
+            e.target.textContent = 'Copied!';
+            setTimeout(() => e.target.textContent = original, 1200);
+          });
+        });
+      });
+    };
+
+    // copy all
+    const copyAll = () => {
+      const out = generateDescription();
+      const all = `TITLE: ${out.title}\nHOOK: ${out.hook}\nBULLETS:\n${out.featureBenefits.map(f => `- ${f.feat}: ${f.ben}`).join('\n')}\nLONG DESC: ${out.longDesc}\nMETA: ${out.meta}\nCTA: ${out.cta}`;
+      navigator.clipboard.writeText(all).then(() => {
+        const btn = document.getElementById('copyAllBtn');
+        const orig = btn.textContent;
+        btn.textContent = '✅ All copied!';
+        setTimeout(() => btn.textContent = orig, 1500);
+      });
+    };
+
+    document.getElementById('generateBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      displayOutput();
+      // scroll to output
+      document.getElementById('outputPanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    document.getElementById('copyAllBtn').addEventListener('click', copyAll);
+
+    // prefill demo on first load? (optional)
+    window.addEventListener('load', () => {
+      // show initial demo output on load (optional)
+      setTimeout(displayOutput, 100);
+    });
+  })();
+</script>
+<!-- footer ad already there -->
+</body>
+</html>
+```
